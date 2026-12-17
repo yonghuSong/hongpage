@@ -2,4 +2,4 @@
 
 앱 다운로드 페이지: https://yonghusong.github.io/hongpage/
 
-APK는 Releases에 올린다. 다운로드 버튼은 `releases/latest/download/hongpage.apk`를 받는다.
+최신 APK는 저장소 맨 위의 `hongpage.apk` 하나로 덮어쓴다(다운로드 버튼이 이 파일을 받는다).
